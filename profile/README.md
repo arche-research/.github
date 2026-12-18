@@ -1,48 +1,79 @@
-# Arche Research
+<p align="center">
+  <a href="https://arche-research.org">
+    <img src="https://raw.githubusercontent.com/arche-research/.github/main/assets/arche-logo-gold.png" alt="Arche" width="76" />
+  </a>
+</p>
 
-**Machine-Verified Post-Quantum Cryptography & Zero-Float Formal Verification**
+<h1 align="center">Arche — The Universal Axiom Collider</h1>
 
-[`Website: arche-research.org`](https://arche-research.org) · [`Enterprise & Licensing: enterprise@arche-research.org`](mailto:enterprise@arche-research.org) · [`Grants: grants@arche-research.org`](mailto:grants@arche-research.org) · [`Security & FIPS 206: security@arche-research.org`](mailto:security@arche-research.org)
+<p align="center">
+  <em>Colliding first-principle law against adversarial reality across matter, logic, and computation.</em>
+</p>
 
-> **17,577 LOC Lean 4.36.0** · **181/181 Foundationally Audited Declarations** (`{propext, Classical.choice, Quot.sound}` only) · **0 `sorry` · 0 `Float`/`Real` · 0 `native_decide`** · **8,669 LOC `#![no_std]` `#![forbid(unsafe_code)]` Rust** · **Dual-Licensed `Apache-2.0 OR MIT`**
+<p align="center">
+  <a href="https://arche-research.org"><strong>Website: arche-research.org</strong></a> ·
+  <a href="https://arche-research.org/#mandate"><strong>Dual-Horizon (Arche &amp; Logos · Apr 2027)</strong></a> ·
+  <a href="https://arche-research.org/#engage"><strong>Enterprise &amp; Grants</strong></a> ·
+  <a href="mailto:enterprise@arche-research.org"><strong>enterprise@arche-research.org</strong></a>
+</p>
+
+> **Series I Public Payload:** **`17,577` LOC Lean 4.36.0** · **`181/181` Foundationally Audited Declarations** (`{propext, Classical.choice, Quot.sound}` only) · **`0 sorry` · `0 Float/Real` · `0 native_decide`** · **`8,669` LOC `#![no_std]` `#![forbid(unsafe_code)]` Rust (`0` crate deps)** · **`54/54` Double-Blind FIPS 206 KATs** · **Dual-Licensed `Apache-2.0 OR MIT`**
 
 ---
 
-## The `Arche` Post-Quantum Verification Trilogy
+## Dual-Horizon Architecture: `Arche` ↔ `Logos`
 
-All three orthogonal pillars below are verified under the unified **`Arche`** zero-float verification discipline over Lean 4.36.0's standard foundational kernel, coupled horizontally via the **`Northstar` KoalaBear $\mathbb{F}_{p^{12}}$ bridge** and a shared **pure-$\mathbb{Q}$ Rényi-2 quadratic-cancellation calculus**:
+Every lasting system in the universe obeys exact conservation laws, hard boundaries, and unbroken causal order. Our work spans four complete orthogonal domains (**`01 · PRINCIPIA`**, **`02 · PHYSIS`**, **`03 · MATERIA`**, **`04 · PRAXIS`**) organized around two tightly coupled horizons:
 
-| Pillar | Repository | Domain | Verified Footprint | Key Cryptographic Breakthroughs |
+| Horizon | System | Role | Status |
+| :--- | :--- | :--- | :--- |
+| **Inner Core** | **`Arche`** — *The Universal Axiom Collider* | *The Floor of Truth* · Collides hypotheses against structural obstructions to forge minimal, zero-axiom laws verified directly by machine (`Hypotheses & Obstructions → Bare-Kernel Collision → Zero-Axiom Laws`). | **Series I Live** |
+| **Outer Runtime** | **`Logos`** — *The Universal Causal Runtime* | *The Ceiling of Creation* · Executes Arche-verified laws with zero-error, bit-exact determinism. Its outer membrane ingests chaotic, fuzzy, or probabilistic signals—including untrusted frontier AI models and autonomous agents—and enforces hard conservation and causal boundaries (`Chaotic Inputs & Frontier AI → Hard Invariant Membrane → Zero-Error Execution`). | **Launching April 2027** ([Request Early Access](https://arche-research.org/#contact)) |
+
+---
+
+## Series I: Machine-Verified Post-Quantum Cryptography & Zero-Float Formal Verification
+
+<p align="center">
+  <a href="https://arche-research.org/#trilogy">
+    <img src="https://raw.githubusercontent.com/arche-research/.github/main/assets/arche-trilogy-architecture.svg" alt="Arche Series I Orthogonal Verification Topology and Heterogeneous Crypto-Agility" width="100%" />
+  </a>
+</p>
+
+### Headline Breakthroughs (Before → After)
+
+| Pillar | Repository | Domain | Verified Footprint | Headline Breakthroughs (`Legacy / Baseline → Arche`) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Pillar I** | **[`arche-fold`](https://github.com/arche-research/arche-fold)** (`v1.1.0`) | **Hash-Based IOPP & Proximity (`Folded-RS`)** | `5,465` LOC Lean 4 · `37/37` thms · [Zenodo DOI](https://doi.org/10.5281/zenodo.25309576) | Weil-6 $\mathbb{F}_{p^6}$ obstruction, contiguous power-arc Folded-RS over $\mathbb{F}_{p^{12}}$, unconditional affine-line MCA (`< 2^{-267}` at `91.96b`, `< 2^{-217}` at `100.65b`) |
-| **Pillar II** | **[`arche-lat`](https://github.com/arche-research/arche-lat)** (`v1.0.0`) | **Cyclotomic Lattice Folding & Verifiable FHE** | `6,037` LOC Lean 4 (`68/68` decls) + `4,191` LOC `#![no_std]` Rust · [Zenodo DOI](https://doi.org/10.5281/zenodo.25324727) | KoalaBear wt-4 zero-divisor witness; tight `> 128b` sets `C_{64,47}` (`2.72x`) & `C_{128,31}` (`4.13x`, *Symphony* `k=3` vs `4`); pure-$\mathbb{Q}$ Rényi-2 blind folding (`k=28 -> 5`, `5.86x` faster); Rabin-certified *Northstar* $\mathbb{F}_{p^{12}}$ bridge (`> 348b` margin) |
-| **Pillar III** | **[`arche-fn`](https://github.com/arche-research/arche-fn)** (`v1.0.0`) | **NIST FIPS 206 Zero-Float Signatures (`FN-DSA`)** | `6,075` LOC Lean 4 (`76/76` thms) + `4,478` LOC `#![no_std]` Rust + `821` LOC Python Oracle · [Zenodo DOI](https://doi.org/10.5281/zenodo.25324737) | Refutes `CVE-2026-77382` (`Q32.32`) & `BerExp` `s>=64->63` cliff; `1/q`-first `Q32.64 == Q64.64` parity; analytic fused `ffLDL` (`2^{96}` sigs); zero-assumption collapsed-tail Rényi; `563 us` sign / `27.5 us` verify (`54/54` blind KATs, `24/24` tamper rejects) |
+| **Pillar I** | **[`arche-fold`](https://github.com/arche-research/arche-fold)** (`v1.1.0`) | **Code-Based IOPP** (`Folded-RS` over $\mathbb{F}_{p^{12}}$) | `5,465` LOC Lean 4 (`37/37` thms) · [DOI](https://doi.org/10.5281/zenodo.25309576) | **`69.86b → 100.65b`** (`< 2⁻²⁶⁷` / `+139b` margin, `126.56b` corridor clearing both `116.13b`/`106.24b` EF Tier III walls) · **`190k → 777 LOC`** (`245×` core / `24×` full MCA proof compression) · **`-24.1%`** proof size & **`8×–16×`** fewer Merkle nodes |
+| **Pillar II** | **[`arche-lat`](https://github.com/arche-research/arche-lat)** (`v1.0.0`) | **Cyclotomic Lattice Folding & Verifiable FHE** | `6,037` LOC Lean 4 (`68/68` decls) + `4,191` LOC Rust · [DOI](https://doi.org/10.5281/zenodo.25324727) | **`k = 28 → k = 5`** Rényi-2 blind folding (**`5.60×`** fewer Ajtai commits, **`5.86×`** faster `12.67 → 2.16 ms`) · **`2.72×–4.13×`** tighter $\beta_{\mathrm{SIS}}$ (*Symphony* `k=4 → 3`, `-25%` commits) · Catches KoalaBear wt-4 zero-divisor & reducible $X^{12}-3$ traps (**`> 348b`** Rabin *Northstar* bridge) · `12/12` forgery rejects |
+| **Pillar III** | **[`arche-fn`](https://github.com/arche-research/arche-fn)** (`v1.0.0`) | **NIST FIPS 206 Zero-Float Signatures (`FN-DSA`)** | `6,075` LOC Lean 4 (`76/76` thms) + `4,478` LOC Rust (`0 B` heap) + `821` LOC Python Oracle · [DOI](https://doi.org/10.5281/zenodo.25324737) | Unlocks FIPS 206 (**`2.39×–5.05×`** smaller on-wire than `ML-DSA`/`SLH-DSA`) for FPU-less silicon · **`2⁵⁵ → 2⁹⁶`** signatures (**`+32b`** past NIST `2⁶⁴`) · Refutes `CVE-2026-77382` & `c-fn-dsa` `BerExp` cliff (`0.88 ns` branchless fix) · **`563 / 27.5 μs`** (`36.4k ver/s`, `0` hw `div`, `54/54` blind KATs, `24/24` tamper rejects) |
+
+### Architecture Note: Homologous Verification Kernel, Heterogeneous Crypto-Agility
+
+All three Series I pillars share a single Lean 4.36.0 bare-kernel verification substrate while deliberately decoupling their underlying hardness assumptions—eliminating cryptographic monoculture risk:
+
+- **01 · Nominal Performance Regime (`Lattice + Code-Based IOPP`)**: Combines `ArcheFN` (`666 B` FIPS 206 lattice signatures), `ArcheLat` (high-throughput cyclotomic lattice folding & verifiable FHE), and `ArcheFold` (information-theoretic, code-based IOPP) to capture maximum bandwidth and latency efficiency.
+- **02 · Lattice-Fallback Regime (`Lattice-Free: Code + Hash`)**: `ArcheFold` itself is **information-theoretically sound**—its core proof assumes **neither lattices nor hashes** (symmetric hashing enters only via Merkle/Fiat–Shamir SNARK compilation). If lattices weaken, systems can decouple `ArcheLat` and `ArcheFN` while keeping the same Lean 4 trust base: pairing `ArcheFold` with hash-based signature primitives.
 
 ---
 
-## Forthcoming Core Engine: `Arche`
+## Enterprise Licensing, Early Access, Custom Verification & Grants
 
-All three public repositories above are powered by **`Arche`** — our upcoming unified zero-float Lean 4.36.0 formal-verification framework and automated proof-discovery engine (architecture & kernel specification forthcoming). Every released artifact audits strictly against Lean 4's minimal foundational axioms `{propext, Classical.choice, Quot.sound}` with zero custom axioms and zero compiler-evaluation escape hatches.
-
----
-
-## Enterprise Licensing, Custom Formal Verification & Grants
-
-While our reference Lean 4 formalizations and portable scalar `#![no_std]` Rust cores remain dual-licensed under **`Apache-2.0 OR MIT`** as open public goods, **Arche Research** partners directly with enterprises, hardware/silicon vendors, protocol teams, and ecosystem foundations:
+While our reference Lean 4 formalizations and portable scalar `#![no_std]` Rust cores remain dual-licensed under **`Apache-2.0 OR MIT`** as open public goods, **Arche & Logos Research** partners directly with enterprises, silicon vendors, protocol teams, and ecosystem foundations:
 
 | Engagement Track | Scope & Deliverables | Target Partners |
 | :--- | :--- | :--- |
-| **1. Bespoke Formal Verification & Audits** | End-to-end zero-`sorry` Lean 4 mechanization for zkVM IOPPs, lattice folding circuits, FHE noise/relinearization modules, and custom post-quantum primitives. | zkVM teams, L1/L2 rollups, FHE & ZKP protocol teams |
-| **2. NIST FIPS 206 (`FN-DSA`) PQ Migration** | Zero-float fixed-point integration for HSMs, hardware wallets, ARM Cortex-M4 / RISC-V / SGX-TDX / `wasm32`, higher-order side-channel masking, empirical `dudect`/TVLA, and official FIPS 206 CAVP alignment. | Silicon & HSM vendors, hardware wallets, PKI/TLS & custody providers |
-| **3. Commercial Accelerated Backends & SLAs** | Production-hardened `AVX-512` / `NEON` / `Metal` / `CUDA` SIMD/GPU backends, compiler translation validation (`Rust MIR / LLVM IR <-> Lean 4`), commercial licensing, and enterprise SLAs. | Enterprise engineering teams deploying PQ crypto at scale |
-| **4. Public-Goods Research Grants (`M1–M4`)** | Milestone-based co-funding for open standardization deliverables documented in `arche-fold`, `arche-lat`, and `arche-fn`. | Ecosystem foundations, public-goods grant committees & standards bodies |
+| **1. `Logos` Early Access (April 2027)** | Early-access integration for **Logos — The Universal Causal Runtime** (governing high-stakes execution, multi-party coordination, and frontier AI / autonomous agent workflows under zero-error invariant membranes). | Enterprise AI, finance, energy, industrial & autonomous-agent teams |
+| **2. Bespoke Formal Verification & Audits** | End-to-end zero-`sorry` Lean 4 mechanization for zkVM IOPPs, lattice folding circuits, FHE noise/relinearization modules, and custom post-quantum primitives. | zkVM teams, L1/L2 rollups, FHE & ZKP protocol teams |
+| **3. NIST FIPS 206 (`FN-DSA`) PQ Migration** | Zero-float fixed-point integration for HSMs, hardware wallets, ARM Cortex-M4 / RISC-V / SGX-TDX / `wasm32`, higher-order side-channel masking, empirical `dudect`/TVLA, and official FIPS 206 CAVP alignment. | Silicon & HSM vendors, hardware wallets, PKI/TLS & custody providers |
+| **4. Commercial Accelerated Backends & Grants (`M1–M4`)** | Production-hardened `AVX-512` / `NEON` / `Metal` / `CUDA` backends, compiler translation validation (`Rust MIR / LLVM IR ↔ Lean 4`), commercial SLAs, and milestone-based public-goods grants. | Enterprise engineering teams, ecosystem foundations & standards bodies |
 
 **Direct Channels:**
-- **Website & Structured Inquiry Intake:** [https://arche-research.org/#engage](https://arche-research.org/#engage)
-- **Enterprise Licensing, Custom Audits & PQ Migration:** [`enterprise@arche-research.org`](mailto:enterprise@arche-research.org)
+- **Website & Structured Inquiry Intake:** [https://arche-research.org/#contact](https://arche-research.org/#contact)
+- **Enterprise Licensing, Logos Early Access & Audits:** [`enterprise@arche-research.org`](mailto:enterprise@arche-research.org)
 - **Ecosystem Grants & Academic Collaboration:** [`grants@arche-research.org`](mailto:grants@arche-research.org)
 - **Security Disclosures & NIST FIPS 206 Standards:** [`security@arche-research.org`](mailto:security@arche-research.org)
 
 ---
 
-*Lead Researcher: **Stella Tingjin Dong** · ORCID: [0009-0003-0636-4761](https://orcid.org/0009-0003-0636-4761)*
+*Founder & Principal Architect: **Stella Tingjin Dong**, Arche & Logos Research · Universal Axioms, Deterministic Causal Runtimes & Machine-Verified Systems · ORCID: [0009-0003-0636-4761](https://orcid.org/0009-0003-0636-4761)*

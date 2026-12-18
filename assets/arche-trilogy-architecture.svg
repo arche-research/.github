@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 568" width="1160" height="568" role="img" aria-label="Arche Series I Orthogonal Verification Topology and Heterogeneous Crypto-Agility Architecture">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#BBA888" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="apex-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262029"/>
+      <stop offset="100%" stop-color="#1B161E"/>
+    </linearGradient>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BBA888"/>
+    </marker>
+    <marker id="arrow-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8EB8A3"/>
+    </marker>
+  </defs>
+
+  <!-- Museum-Grade Framed Dark Canvas (Crisp on Both GitHub Light & Dark Themes) -->
+  <rect x="1" y="1" width="1158" height="566" rx="12" fill="#171219" stroke="#2F2933" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1158" height="566" rx="12" fill="url(#grid)"/>
+  <rect x="24" y="1" width="1112" height="3" rx="1.5" fill="#BBA888" fill-opacity="0.85"/>
+
+  <!-- Top Apex: Homologous Verification Kernel -->
+  <rect x="110" y="24" width="940" height="94" rx="8" fill="url(#apex-fill)" stroke="#BBA888" stroke-opacity="0.6" stroke-width="1.4"/>
+  <text x="580" y="49" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#BBA888" letter-spacing="1.4">ARCHE · HOMOLOGOUS VERIFICATION KERNEL (SERIES I)</text>
+  <text x="580" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#E9E4DE">Lean 4.36.0 Bare Kernel · {propext, Classical.choice, Quot.sound}</text>
+  <text x="580" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#B0A7B0">17,577 LOC Lean 4 · 181/181 Audited Decls · 8,669 LOC #![no_std] Rust · 0 sorry · 0 Float/Real · 0 native_decide</text>
+
+  <!-- Vertical Trunk & Orthogonal Branching Lines -->
+  <line x1="580" y1="118" x2="580" y2="146" stroke="#BBA888" stroke-opacity="0.78" stroke-width="1.6"/>
+  <line x1="196" y1="146" x2="964" y2="146" stroke="#BBA888" stroke-opacity="0.78" stroke-width="1.6"/>
+  <line x1="196" y1="146" x2="196" y2="172" stroke="#BBA888" stroke-opacity="0.78" stroke-width="1.6" marker-end="url(#arrow-gold)"/>
+  <line x1="580" y1="146" x2="580" y2="172" stroke="#BBA888" stroke-opacity="0.78" stroke-width="1.6" marker-end="url(#arrow-gold)"/>
+  <line x1="964" y1="146" x2="964" y2="172" stroke="#BBA888" stroke-opacity="0.78" stroke-width="1.6" marker-end="url(#arrow-gold)"/>
+
+  <!-- Pillar I Box: ArcheFold (x=26..366, w=340) -->
+  <rect x="26" y="180" width="340" height="182" rx="6" fill="#1F1A21" stroke="#2F2933" stroke-width="1.3"/>
+  <rect x="26" y="180" width="340" height="4" rx="2" fill="#BBA888"/>
+  <text x="44" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#847B86">PILLAR I · CODE-BASED IOPP</text>
+  <text x="348" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BBA888">v1.1.0</text>
+  <text x="44" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#E9E4DE">ArcheFold</text>
+  <text x="44" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#BBA888">Folded-RS over KoalaBear F_(p^12)</text>
+  <line x1="44" y1="267" x2="348" y2="267" stroke="#2F2933" stroke-width="1"/>
+  <text x="44" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="700" fill="#8EB8A3">69.86b -&gt; 100.65b · 190k -&gt; 777 LOC</text>
+  <text x="44" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.3" fill="#E9E4DE">MCA &lt;2^-267 (+139b) · 126.56b corridor</text>
+  <text x="44" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#B0A7B0">5,465 LOC Lean 4 · 37/37 audited thms</text>
+  <text x="44" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#BBA888">Info-theoretic (0 lattice / 0 hash core)</text>
+
+  <!-- Pillar II Box: ArcheLat (x=410..750, w=340) -->
+  <rect x="410" y="180" width="340" height="182" rx="6" fill="#1F1A21" stroke="#2F2933" stroke-width="1.3"/>
+  <rect x="410" y="180" width="340" height="4" rx="2" fill="#A396B2"/>
+  <text x="428" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#847B86">PILLAR II · LATTICE &amp; FHE</text>
+  <text x="732" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BBA888">v1.0.0</text>
+  <text x="428" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#E9E4DE">ArcheLat</text>
+  <text x="428" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#BBA888">Cyclotomic R_q &amp; Verifiable FHE</text>
+  <line x1="428" y1="267" x2="732" y2="267" stroke="#2F2933" stroke-width="1"/>
+  <text x="428" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="700" fill="#8EB8A3">k = 28 -&gt; k = 5 · 5.86x faster blind fold</text>
+  <text x="428" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.3" fill="#E9E4DE">4.13x tighter beta_SIS · Symphony k=4-&gt;3</text>
+  <text x="428" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#B0A7B0">6,037 LOC Lean 4 · 4,191 LOC no_std Rust</text>
+  <text x="428" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#BBA888">68/68 decls · 2 traps caught · 12/12 rejects</text>
+
+  <!-- Pillar III Box: ArcheFN (x=794..1134, w=340) -->
+  <rect x="794" y="180" width="340" height="182" rx="6" fill="#1F1A21" stroke="#2F2933" stroke-width="1.3"/>
+  <rect x="794" y="180" width="340" height="4" rx="2" fill="#8EB8A3"/>
+  <text x="812" y="207" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#847B86">PILLAR III · NIST FIPS 206</text>
+  <text x="1116" y="207" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#BBA888">v1.0.0</text>
+  <text x="812" y="235" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#E9E4DE">ArcheFN</text>
+  <text x="812" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="#BBA888">Zero-Float FN-DSA-512 &amp; FN-DSA-1024</text>
+  <line x1="812" y1="267" x2="1116" y2="267" stroke="#2F2933" stroke-width="1"/>
+  <text x="812" y="287" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" font-weight="700" fill="#8EB8A3">2^55 -&gt; 2^96 Sigs · 563 / 27.5 us</text>
+  <text x="812" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.3" fill="#E9E4DE">Refutes CVE-2026-77382 &amp; c-fn-dsa cliff</text>
+  <text x="812" y="326" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" fill="#B0A7B0">6,075 LOC Lean 4 · 4,478 LOC Rust (0 B)</text>
+  <text x="812" y="346" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#BBA888">76/76 thms · 54/54 blind KATs · 0 hw div</text>
+
+  <!-- Horizontal Bridge 1: Pillar I <-> Pillar II (center x=388) -->
+  <line x1="372" y1="271" x2="404" y2="271" stroke="#8EB8A3" stroke-width="1.6" stroke-dasharray="4 3" marker-start="url(#arrow-mint)" marker-end="url(#arrow-mint)"/>
+  <line x1="388" y1="380" x2="388" y2="277" stroke="#8EB8A3" stroke-opacity="0.65" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect x="276" y="380" width="224" height="46" rx="5" fill="#1F1A21" stroke="#BBA888" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="388" y="399" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#D6C7AC">Northstar F_(p^12) Bridge</text>
+  <text x="388" y="416" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#8EB8A3">Rabin tower · &gt;348b soundness margin</text>
+
+  <!-- Horizontal Bridge 2: Pillar II <-> Pillar III (center x=772) -->
+  <line x1="756" y1="271" x2="788" y2="271" stroke="#8EB8A3" stroke-width="1.6" stroke-dasharray="4 3" marker-start="url(#arrow-mint)" marker-end="url(#arrow-mint)"/>
+  <line x1="772" y1="380" x2="772" y2="277" stroke="#8EB8A3" stroke-opacity="0.65" stroke-width="1.1" stroke-dasharray="3 3"/>
+  <rect x="660" y="380" width="224" height="46" rx="5" fill="#1F1A21" stroke="#BBA888" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="772" y="399" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#D6C7AC">Pure-Q Renyi-2 Calculus</text>
+  <text x="772" y="416" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#8EB8A3">k=28-&gt;5 blind fold · 2^96 sig lifetime</text>
+
+  <!-- Bottom Band: Heterogeneous Crypto-Agility -->
+  <rect x="26" y="446" width="1108" height="100" rx="6" fill="#140F16" stroke="#2F2933" stroke-width="1.2"/>
+  <rect x="26" y="446" width="3.5" height="100" rx="1.5" fill="#BBA888"/>
+  <text x="44" y="468" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="700" fill="#BBA888" letter-spacing="1.1">HETEROGENEOUS CRYPTO-AGILITY · ZERO CRYPTOGRAPHIC MONOCULTURE</text>
+
+  <!-- Regime 01 -->
+  <rect x="44" y="479" width="526" height="54" rx="4" fill="#1F1A21" stroke="#262129" stroke-width="1"/>
+  <text x="58" y="499" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="700" fill="#D6C7AC">01 · NOMINAL REGIME  [Lattice + Code-Based IOPP]</text>
+  <text x="58" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.7" fill="#B0A7B0">ArcheFN (666 B sigs) + ArcheLat (FHE/fold) + ArcheFold (IOPP) -&gt; max efficiency</text>
+
+  <!-- Regime 02 -->
+  <rect x="590" y="479" width="526" height="54" rx="4" fill="#1F1A21" stroke="#8EB8A3" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="604" y="499" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.4" font-weight="700" fill="#8EB8A3">02 · LATTICE-FALLBACK REGIME  [Lattice-Free: Code + Hash]</text>
+  <text x="604" y="519" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.7" fill="#B0A7B0">Decouple lattice pillars; pair ArcheFold (0 lattice/hash) + hash sig primitives</text>
+</svg>
