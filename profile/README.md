@@ -72,4 +72,4 @@ While our reference Lean 4 formalizations and portable scalar `#![no_std]` Rust 
 
 ---
 
-*Founder & Principal Architect: **Stella Tingjin Dong**, Arche Research · Universal Axioms, Formal Verification & Machine-Verified Systems · ORCID: [0009-0003-0636-4761](https://orcid.org/0009-0003-0636-4761)*
+*Founder & Chief Scientist: **Stella Tingjin Dong**, Arche Research · Universal Axioms, Formal Verification & Machine-Verified Systems · ORCID: [0009-0003-0636-4761](https://orcid.org/0009-0003-0636-4761)*
